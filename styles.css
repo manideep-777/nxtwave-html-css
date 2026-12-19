@@ -126,7 +126,7 @@ body {
     font-size: 1rem;
     transition: background-color 0.2s;
 }
-
+/* 
 .hero-media {
     flex: 1.1;
     display: flex;
@@ -212,7 +212,7 @@ body {
 }
 
 /* Video Controls */
-.video-controls {
+/* .video-controls {
     display: flex;
     align-items: center;
     gap: 12px;
@@ -220,7 +220,7 @@ body {
     color: #ffffff;
     font-size: 0.85rem;
     font-weight: 500;
-}
+} */ 
 
 @media (max-width: 800px) {
     .hero-section {
